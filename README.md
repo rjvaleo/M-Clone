@@ -1,10 +1,10 @@
-# M-Clone
+# idMLab Pro
 
 [![Version](https://img.shields.io/badge/version-0.8.0--alpha-E65100)](CHANGELOG.md)
-[![Release](https://img.shields.io/badge/release-alpha_prerelease-FF6F00?logo=github)](https://github.com/rjvaleo/M-Clone/releases/latest)
-[![GitHub Pages deployment](https://github.com/rjvaleo/M-Clone/actions/workflows/pages.yml/badge.svg)](https://github.com/rjvaleo/M-Clone/actions/workflows/pages.yml)
-[![Build Release](https://github.com/rjvaleo/M-Clone/actions/workflows/release.yml/badge.svg)](https://github.com/rjvaleo/M-Clone/actions/workflows/release.yml)
-[![Launch M-Clone](https://img.shields.io/badge/Launch_M--Clone-GitHub_Pages-222222?logo=github)](https://rjvaleo.github.io/M-Clone/)
+[![Release](https://img.shields.io/badge/release-alpha_prerelease-FF6F00?logo=github)](https://github.com/rjvaleo/idMLab-Pro/releases/latest)
+[![GitHub Pages deployment](https://github.com/rjvaleo/idMLab-Pro/actions/workflows/pages.yml/badge.svg)](https://github.com/rjvaleo/idMLab-Pro/actions/workflows/pages.yml)
+[![Build Release](https://github.com/rjvaleo/idMLab-Pro/actions/workflows/release.yml/badge.svg)](https://github.com/rjvaleo/idMLab-Pro/actions/workflows/release.yml)
+[![Launch idMLab Pro](https://img.shields.io/badge/Launch_idMLab_Pro-GitHub_Pages-222222?logo=github)](https://rjvaleo.github.io/idMLab-Pro/)
 
 > **Alpha — 0.8.0.** M Classic Web is feature-complete against the M 2.7 manual
 > audit apart from documented exclusions, and every gate below was green at its
@@ -14,13 +14,13 @@
 > [`CHANGELOG.md`](CHANGELOG.md) for what this build includes, what it excludes,
 > and its known limitations.
 
-**Live web app:** [Launch M-Clone on GitHub Pages](https://rjvaleo.github.io/M-Clone/).
+**Live web app:** [Launch M-Clone on GitHub Pages](https://rjvaleo.github.io/idMLab-Pro/).
 Every push to `master` is tested, compiled, and deployed automatically by
 GitHub Actions. The deploy stops at the coverage gate while `npm run coverage`
 is below its thresholds, as it is on 31 October 2026, so the live app is the
 last build that passed (7 August 2026).
 
-**Downloads:** [the latest release](https://github.com/rjvaleo/M-Clone/releases/latest)
+**Downloads:** [the latest release](https://github.com/rjvaleo/idMLab-Pro/releases/latest)
 ships a self-contained `m-clone-<version>-standalone.html` (open it directly in a
 browser — no server, no install) and `m-clone-<version>-web.zip` (the static
 build for your own hosting), with `SHA256SUMS.txt`.
@@ -281,7 +281,7 @@ then open `dist-single/index.html`.
 ## Deploy to GitHub Pages
 
 The live application runs at
-[rjvaleo.github.io/M-Clone](https://rjvaleo.github.io/M-Clone/). The tested
+[rjvaleo.github.io/idMLab-Pro](https://rjvaleo.github.io/idMLab-Pro/). The tested
 `.github/workflows/pages.yml` pipeline rebuilds and deploys it automatically on
 every push to `master`; generated files are not committed to the repository.
 
@@ -289,7 +289,7 @@ every push to `master`; generated files are not committed to the repository.
 npm run build:pages
 ```
 
-The output is written to `dist-pages/` with `/M-Clone/` asset URLs. The workflow
+The output is written to `dist-pages/` with `/idMLab-Pro/` asset URLs. The workflow
 runs the 100%-coverage product gate and manual-conformance suite before it
 uploads that directory. GitHub Pages supplies the HTTPS secure context required
 by Web MIDI; device access still depends on browser support and user permission.
@@ -319,7 +319,7 @@ git tag -a v0.8.0-alpha -m "M-Clone 0.8.0-alpha" && git push origin v0.8.0-alpha
 ```
 
 For MIDI hardware, prefer the hosted
-[GitHub Pages app](https://rjvaleo.github.io/M-Clone/) or your own HTTPS host:
+[GitHub Pages app](https://rjvaleo.github.io/idMLab-Pro/) or your own HTTPS host:
 Web MIDI requires a secure context and explicit permission, and browsers may
 restrict device access for a local file. The built-in Synth works everywhere.
 

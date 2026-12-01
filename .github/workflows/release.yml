@@ -112,7 +112,7 @@ jobs:
             gh release upload "$TAG" release/* --clobber
           else
             gh release create "$TAG" release/* \
-              --title "M-Clone $VERSION" \
+              --title "idMLab Pro $VERSION" \
               "${NOTES_FLAG[@]}" \
               "${FLAGS[@]}"
           fi
